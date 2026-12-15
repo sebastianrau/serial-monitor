@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/tc-hib/winres v0.3.1
-	github.com/wailsapp/wails/v2 v2.17.1
+	github.com/wailsapp/wails/v2 v2.17.2
 	go.bug.st/serial v1.8.0
 )
 
